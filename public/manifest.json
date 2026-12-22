@@ -1,0 +1,17 @@
+{
+  "name": "CareBridge AI",
+  "short_name": "CareBridge",
+  "description": "Your Personal Healthcare & Caregiver Sync Companion",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F9F4",
+  "theme_color": "#3E754B",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

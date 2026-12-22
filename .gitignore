@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Chat attachments and local tool folder
+.cloud-attachments/
+.freebuff/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Local database, uploads and Python cache
+backend/uploads/
+*.db
+*.sqlite3
+__pycache__/
+*.pyc
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+~$*
+
+# Local deploy secrets (never commit)
+deploy-secrets.local.txt
